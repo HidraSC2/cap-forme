@@ -1,49 +1,49 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "prices": {
   "tomate": {
    "eurKg": 4.99,
-   "n": 71
+   "n": 68
   },
   "tomate-cerise": {
-   "eurKg": 7.99,
-   "n": 26
+   "eurKg": 7.98,
+   "n": 27
   },
   "carotte": {
    "eurKg": 1.99,
-   "n": 75
+   "n": 77
   },
   "courgette": {
-   "eurKg": 2.89,
-   "n": 66
+   "eurKg": 2.61,
+   "n": 72
   },
   "aubergine": {
    "eurKg": 4.6,
-   "n": 40
+   "n": 42
   },
   "oignon": {
-   "eurKg": 2.79,
-   "n": 32
+   "eurKg": 2.49,
+   "n": 35
   },
   "oignon-rouge": {
-   "eurKg": 3.23,
-   "n": 45
+   "eurKg": 3.29,
+   "n": 47
   },
   "echalote": {
-   "eurKg": 6.5,
-   "n": 32
+   "eurKg": 6.24,
+   "n": 34
   },
   "ail": {
    "eurKg": 13.9,
-   "n": 32
+   "n": 31
   },
   "pomme-de-terre": {
-   "eurKg": 2,
-   "n": 81
+   "eurKg": 2.24,
+   "n": 76
   },
   "patate-douce": {
-   "eurKg": 2.99,
-   "n": 40
+   "eurKg": 2.92,
+   "n": 56
   },
   "brocoli": {
    "eurKg": 4.98,
@@ -51,35 +51,35 @@
   },
   "chou-fleur": {
    "eurKg": 3.32,
-   "n": 21
+   "n": 23
   },
   "epinard": {
-   "eurKg": 6.07,
-   "n": 10
+   "eurKg": 6.6,
+   "n": 11
   },
   "champignon": {
-   "eurKg": 10.6,
+   "eurKg": 7.69,
    "n": 32
   },
   "concombre": {
-   "eurKg": 4.63,
-   "n": 50
+   "eurKg": 4.54,
+   "n": 46
   },
   "salade": {
-   "eurKg": 4.63,
-   "n": 68
+   "eurKg": 4.57,
+   "n": 70
   },
   "roquette": {
-   "eurKg": 17.9,
-   "n": 4
+   "eurKg": 10.32,
+   "n": 10
   },
   "poireau": {
    "eurKg": 2.99,
    "n": 51
   },
   "butternut": {
-   "eurKg": 2.6,
-   "n": 14
+   "eurKg": 2.35,
+   "n": 16
   },
   "endive": {
    "eurKg": 3.19,
@@ -90,36 +90,36 @@
    "n": 8
   },
   "avocat": {
-   "eurKg": 10.65,
-   "n": 57
-  },
-  "citron": {
-   "eurKg": 4.38,
+   "eurKg": 8.6,
    "n": 67
   },
+  "citron": {
+   "eurKg": 4.12,
+   "n": 68
+  },
   "citron-vert": {
-   "eurKg": 6.99,
-   "n": 31
+   "eurKg": 7.25,
+   "n": 32
   },
   "orange": {
-   "eurKg": 2.9,
-   "n": 81
+   "eurKg": 2.89,
+   "n": 85
   },
   "clementine": {
    "eurKg": 3.99,
-   "n": 32
+   "n": 40
   },
   "pomme": {
-   "eurKg": 3.01,
+   "eurKg": 2.99,
    "n": 65
   },
   "banane": {
    "eurKg": 1.99,
-   "n": 40
+   "n": 44
   },
   "poire": {
-   "eurKg": 3.95,
-   "n": 47
+   "eurKg": 3.79,
+   "n": 59
   },
   "kiwi": {
    "eurKg": 7.39,
@@ -127,11 +127,11 @@
   },
   "mangue": {
    "eurKg": 6.63,
-   "n": 29
+   "n": 36
   },
   "fraise": {
-   "eurKg": 11.95,
-   "n": 10
+   "eurKg": 8.98,
+   "n": 17
   },
   "gingembre": {
    "eurKg": 6.99,
@@ -150,15 +150,15 @@
    "n": 5
   },
   "boeuf-hache": {
-   "eurKg": 21.06,
-   "n": 93
+   "eurKg": 21.23,
+   "n": 91
   },
   "jambon-blanc": {
-   "eurKg": 16.38,
-   "n": 85
+   "eurKg": 16.36,
+   "n": 83
   },
   "lardons": {
-   "eurKg": 10.7,
+   "eurKg": 10.02,
    "n": 90
   },
   "saumon": {
@@ -166,7 +166,7 @@
    "n": 26
   },
   "saumon-fume": {
-   "eurKg": 44.83,
+   "eurKg": 43.38,
    "n": 65
   },
   "cabillaud": {
@@ -174,52 +174,52 @@
    "n": 52
   },
   "crevette": {
-   "eurKg": 32.63,
-   "n": 54
+   "eurKg": 32.45,
+   "n": 53
   },
   "oeuf": {
    "eurKg": 4.02,
-   "n": 17
+   "n": 18
   },
   "lait": {
-   "eurKg": 1.24,
-   "n": 56
+   "eurKg": 1.21,
+   "n": 53
   },
   "yaourt": {
    "eurKg": 2.42,
-   "n": 61
+   "n": 60
   },
   "yaourt-grec": {
    "eurKg": 3.98,
-   "n": 51
+   "n": 52
   },
   "skyr": {
-   "eurKg": 6.82,
-   "n": 55
+   "eurKg": 7.06,
+   "n": 53
   },
   "beurre": {
-   "eurKg": 11.5,
-   "n": 93
+   "eurKg": 11.51,
+   "n": 92
   },
   "parmesan": {
    "eurKg": 31.67,
    "n": 51
   },
   "emmental": {
-   "eurKg": 8.25,
+   "eurKg": 8.3,
    "n": 95
   },
   "mozzarella": {
-   "eurKg": 8.48,
+   "eurKg": 8.56,
    "n": 71
   },
   "feta": {
-   "eurKg": 18.93,
-   "n": 53
+   "eurKg": 17.95,
+   "n": 55
   },
   "chevre": {
-   "eurKg": 16.17,
-   "n": 93
+   "eurKg": 14.58,
+   "n": 91
   },
   "comte": {
    "eurKg": 19.85,
@@ -227,15 +227,15 @@
   },
   "ricotta": {
    "eurKg": 7.52,
-   "n": 35
+   "n": 36
   },
   "tofu": {
-   "eurKg": 10.46,
-   "n": 66
+   "eurKg": 10.36,
+   "n": 65
   },
   "pate-brisee": {
-   "eurKg": 6.57,
-   "n": 49
+   "eurKg": 6.59,
+   "n": 50
   },
   "pate-pizza": {
    "eurKg": 5.7,
@@ -246,20 +246,20 @@
    "n": 90
   },
   "houmous": {
-   "eurKg": 16.91,
-   "n": 60
+   "eurKg": 16.97,
+   "n": 59
   },
   "pates": {
-   "eurKg": 3.16,
-   "n": 89
+   "eurKg": 3.17,
+   "n": 86
   },
   "riz-basmati": {
-   "eurKg": 5,
-   "n": 71
+   "eurKg": 5.03,
+   "n": 72
   },
   "riz-complet": {
    "eurKg": 5.76,
-   "n": 47
+   "n": 46
   },
   "quinoa": {
    "eurKg": 9.8,
@@ -270,12 +270,12 @@
    "n": 48
   },
   "lentille-verte": {
-   "eurKg": 4.16,
+   "eurKg": 4.33,
    "n": 86
   },
   "lentille-corail": {
    "eurKg": 5.18,
-   "n": 38
+   "n": 37
   },
   "nouille": {
    "eurKg": 5.11,
@@ -283,26 +283,26 @@
   },
   "flocon-avoine": {
    "eurKg": 3.78,
-   "n": 36
+   "n": 37
   },
   "farine": {
    "eurKg": 1.39,
-   "n": 71
+   "n": 70
   },
   "thon": {
    "eurKg": 17.42,
-   "n": 90
+   "n": 89
   },
   "sardine": {
-   "eurKg": 19.79,
+   "eurKg": 19.96,
    "n": 88
   },
   "maquereau": {
-   "eurKg": 14.2,
-   "n": 83
+   "eurKg": 14.28,
+   "n": 84
   },
   "pois-chiche": {
-   "eurKg": 4.25,
+   "eurKg": 4.3,
    "n": 85
   },
   "haricot-blanc": {
@@ -310,7 +310,7 @@
    "n": 78
   },
   "mais": {
-   "eurKg": 4.44,
+   "eurKg": 4.4,
    "n": 86
   },
   "coulis-tomate": {
@@ -326,12 +326,12 @@
    "n": 81
   },
   "pain-complet": {
-   "eurKg": 4.34,
-   "n": 76
+   "eurKg": 4.3,
+   "n": 73
   },
   "pain-mie": {
-   "eurKg": 3.86,
-   "n": 86
+   "eurKg": 3.8,
+   "n": 88
   },
   "pain-burger": {
    "eurKg": 5.64,
@@ -346,11 +346,11 @@
    "n": 39
   },
   "fruits-rouges": {
-   "eurKg": 10.92,
-   "n": 19
+   "eurKg": 11.18,
+   "n": 20
   },
   "huile-olive": {
-   "eurKg": 15.17,
+   "eurKg": 14.85,
    "n": 93
   },
   "pesto": {
@@ -358,15 +358,15 @@
    "n": 89
   },
   "chocolat-noir": {
-   "eurKg": 29.9,
-   "n": 81
+   "eurKg": 30.9,
+   "n": 79
   },
   "beurre-cacahuete": {
    "eurKg": 9.36,
    "n": 82
   },
   "amande": {
-   "eurKg": 25.01,
+   "eurKg": 25.28,
    "n": 70
   },
   "noix": {
@@ -379,7 +379,7 @@
   },
   "noix-cajou": {
    "eurKg": 20.27,
-   "n": 55
+   "n": 53
   },
   "graines-courge": {
    "eurKg": 21.98,
@@ -394,12 +394,12 @@
    "n": 58
   },
   "compote": {
-   "eurKg": 4.07,
+   "eurKg": 4.28,
    "n": 71
   },
   "muesli": {
-   "eurKg": 8.85,
-   "n": 78
+   "eurKg": 8.96,
+   "n": 79
   }
  }
 }
